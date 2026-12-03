@@ -28,6 +28,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 0 # full history so secret scanning can see all commits
+          persist-credentials: false # brakes only read; no push needs git creds
 
       - name: Install the brake toolchain
         uses: ./.github/actions/setup-iac-brakes
