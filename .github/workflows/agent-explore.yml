@@ -130,10 +130,12 @@ jobs:
             2. **Where** — files and line ranges a change would most likely touch (`path:line`); note if it changes the public module's interface.
             3. **Blast radius** — small / medium / large, with one line of why (a public-module interface change affects the consumer).
             4. **Door** — two-way (reversible) or one-way (hard to reverse), with one line of why.
-            5. **Size** — is this ONE behaviour, one seam, one PR? It is TOO BIG if it bundles
-               multiple changes (the title has "and"/"+"), touches several modules for separate
-               reasons, or mixes a robustness/scale concern with the core change — simplest-first,
-               that layer is a follow-up ticket.
+            5. **Size** — state the change as ONE user-facing verb. FIRST propose the smallest
+               sensible split; rate it one PR only if every piece would be too trivial to stand
+               alone. TOO BIG signals: a sequence in the title or what-to-build ("and", "+", "→",
+               "then", "/", verbs joined by commas); it stands up new infrastructure AND wires
+               something onto it; it touches several modules for separate reasons; or it mixes a
+               robustness/scale concern with the core change. When too big, propose the split in Risks.
             6. **Readiness** — is the ticket well-formed enough to implement (the ticket-quality
                standard): a clear *what to build*, verifiable acceptance criteria, out-of-scope named,
                domain language, no stale file paths? A thin, ambiguous, or underspecified ticket is
