@@ -1,6 +1,6 @@
 # software-factory-example-terraform
 
-A Terraform **module library** built by its own software factory. It exposes **one public module** (`modules/public/app`) consumed by `software-factory-example-python`; implementation modules live in `modules/private/*`. This repo owns **no persistent infrastructure** — it only ever `apply`s **ephemerally** to test modules, then destroys them.
+A Terraform **module library** built by its own software factory. It exposes **one public module** (`modules/public/app`) with implementation modules in `modules/private/*`. This repo owns **no persistent infrastructure** — it only ever `apply`s **ephemerally** to test modules, then destroys them.
 
 Read these before proposing changes, and use their terms exactly:
 
@@ -14,7 +14,6 @@ Read these before proposing changes, and use their terms exactly:
 Part of a three-repo setup (home-repo ADR-0001):
 
 - **Hub** — [`software-factory-example-home-repo`](https://github.com/EduardBargues/software-factory-example-home-repo) (`../software-factory-example-home-repo`; clone if missing). **Read its `CLAUDE.md` to understand — or answer questions about — the whole factory** (brakes, accelerators, topology). Shared skills/vocab/reusable-workflows live there, pinned by tag.
-- **Consumed by** [`software-factory-example-python`](https://github.com/EduardBargues/software-factory-example-python) — the app repo pins this repo's `modules/public/app` at a tag.
 
 ## Module contract
 

@@ -2,10 +2,8 @@
 
 A Terraform **module library**, built and tested by its own software factory — the
 infrastructure half of a multi-repo software-factory setup. It exposes **one public
-module** (`modules/public/app`) consumed by
-[`software-factory-example-python`](https://github.com/EduardBargues/software-factory-example-python),
-over private internals. It owns no persistent infrastructure — it only applies
-**ephemerally** to test modules, then destroys them.
+module** (`modules/public/app`) over private internals. It owns no persistent
+infrastructure — it only applies **ephemerally** to test modules, then destroys them.
 
 Canonical docs — read these before proposing changes, and use their terms exactly:
 
@@ -17,7 +15,7 @@ Canonical docs — read these before proposing changes, and use their terms exac
 
 ## Part of a multi-repo factory
 
-This repo is the **infrastructure** half of a three-repo setup. Shared agent skills, vocabulary, and the cross-repo setup guide live in the **home repo** ([`software-factory-example-home-repo`](https://github.com/EduardBargues/software-factory-example-home-repo)) — run *cross-repo* agent sessions from there, and see its [`NEW-REPO-CHECKLIST`](https://github.com/EduardBargues/software-factory-example-home-repo/blob/main/docs/factory/NEW-REPO-CHECKLIST.md) to stand up a new factory repo. The consumer is the app repo, [`software-factory-example-python`](https://github.com/EduardBargues/software-factory-example-python).
+This repo is the **infrastructure** half of a three-repo setup. Shared agent skills, vocabulary, and the cross-repo setup guide live in the **home repo** ([`software-factory-example-home-repo`](https://github.com/EduardBargues/software-factory-example-home-repo)) — run *cross-repo* agent sessions from there, and see its [`NEW-REPO-CHECKLIST`](https://github.com/EduardBargues/software-factory-example-home-repo/blob/main/docs/factory/NEW-REPO-CHECKLIST.md) to stand up a new factory repo.
 
 ## Consuming the module
 
