@@ -60,7 +60,7 @@ terraform output role_arns
   gh secret set AWS_TESTING_ROLE_ARN --repo EduardBargues/software-factory-example-terraform \
     --body "$(terraform -chdir=modules/private/github-oidc output -json role_arns | jq -r .testing)"
   ```
-- **staging** / **production** → the **app repo** (`software-factory-example-python`),
+- **staging** / **production** → the app repo that consumes this module library,
   for its deploy tier. Wire these when that deploy lands (the workflow will define
   the exact secret names, e.g. `AWS_STAGING_ROLE_ARN` / `AWS_PRODUCTION_ROLE_ARN`).
 

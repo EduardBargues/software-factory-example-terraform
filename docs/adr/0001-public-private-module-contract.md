@@ -5,7 +5,7 @@
 
 ## Situation
 
-This repo is a Terraform **module library** consumed by `software-factory-example-python`. We must decide (1) what surface consumers depend on, and (2) how modules are distributed and versioned.
+This repo is a Terraform **module library** consumed by app repos. We must decide (1) what surface consumers depend on, and (2) how modules are distributed and versioned.
 
 ## Options
 

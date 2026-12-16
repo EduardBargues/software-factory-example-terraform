@@ -1,9 +1,8 @@
 # SPEC — the Terraform module-library factory
 
-The agent pipeline that builds and tests this repo. It mirrors the app repo's
-factory (`software-factory-example-python`) and adapts the brakes and testing for
-Infrastructure-as-Code. For the system-wide multi-repo design, see the home repo's
-`docs/factory/SPEC.md`.
+The agent pipeline that builds and tests this repo. It mirrors the app repo
+factory pattern and adapts the brakes and testing for Infrastructure-as-Code.
+For the system-wide multi-repo design, see the home repo's `docs/factory/SPEC.md`.
 
 ## What this repo is
 
