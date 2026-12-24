@@ -1,7 +1,7 @@
 # `app` — the public module (the supported contract)
 
-This is the **only** consumable module in this repository. The app repo
-(`software-factory-example-python`) depends on exactly this interface:
+This is the **only** consumable module in this repository. App repos depend
+on exactly this interface:
 
 ```hcl
 module "app" {
