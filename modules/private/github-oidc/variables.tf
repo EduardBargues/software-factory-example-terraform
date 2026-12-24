@@ -30,15 +30,10 @@ variable "environments" {
       ]
     }
     staging = {
-      allowed_subs = [
-        "repo:EduardBargues@6433629/software-factory-example-python@1464289503:pull_request",
-        "repo:EduardBargues@6433629/software-factory-example-python@1464289503:ref:refs/heads/main",
-      ]
+      allowed_subs = []
     }
     production = {
-      allowed_subs = [
-        "repo:EduardBargues@6433629/software-factory-example-python@1464289503:ref:refs/heads/main",
-      ]
+      allowed_subs = []
     }
   }
 }
