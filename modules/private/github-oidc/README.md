@@ -60,9 +60,9 @@ terraform output role_arns
   gh secret set AWS_TESTING_ROLE_ARN --repo EduardBargues/software-factory-example-terraform \
     --body "$(terraform -chdir=modules/private/github-oidc output -json role_arns | jq -r .testing)"
   ```
-- **staging** / **production** → the app repo that consumes this module library,
-  for its deploy tier. Wire these when that deploy lands (the workflow will define
-  the exact secret names, e.g. `AWS_STAGING_ROLE_ARN` / `AWS_PRODUCTION_ROLE_ARN`).
+- **staging** / **production** → currently empty: no repo is trusted. Wire these to
+  an app repo when its deploy lands (the workflow will define the exact secret names,
+  e.g. `AWS_STAGING_ROLE_ARN` / `AWS_PRODUCTION_ROLE_ARN`).
 
 ```bash
 terraform -chdir=modules/private/github-oidc output -json role_arns   # all three ARNs
@@ -92,8 +92,8 @@ maintain — any resource type works, as long as it's tagged for the environment
 ## Trust mapping (defaults, edit in `variables.tf`)
 
 - **testing** — trusted by this repo's `run-e2e` (subject `…:*`).
-- **staging** — trusted by the app repo on a PR (`…:pull_request`) and on `main`.
-- **production** — trusted by the app repo's **main** only (`…:ref:refs/heads/main`).
+- **staging** — no trusted subjects.
+- **production** — no trusted subjects.
 
 Subjects use GitHub's immutable-subject format
 (`repo:<owner>@<owner_id>/<repo>@<repo_id>:…`), which both repos already emit.
